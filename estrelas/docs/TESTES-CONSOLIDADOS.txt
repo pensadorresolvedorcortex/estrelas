@@ -1,0 +1,82 @@
+Validação desta consolidação: PHP CLI 8.4.24. 49 verificações unitárias passaram. Testes de integração com SQLite via PHP não executados (driver ausente). MySQL, navegador e servidor não testados.
+
+No syntax errors detected in app/actions.php
+No syntax errors detected in app/config.example.php
+No syntax errors detected in app/core.php
+No syntax errors detected in app/monitor-view.php
+No syntax errors detected in app/monitor.php
+No syntax errors detected in app/schema.php
+No syntax errors detected in bin/create-admin.php
+No syntax errors detected in bin/security-check.php
+No syntax errors detected in bin/setup.php
+No syntax errors detected in public/index.php
+No syntax errors detected in tests/database.php
+No syntax errors detected in tests/monitor-database.php
+No syntax errors detected in tests/monitor.php
+No syntax errors detected in tests/session-v31.php
+No syntax errors detected in tests/unit.php
+PASS: node --check public/assets/app.js
+
+unit.php (exit 0)
+PASS XSS: escape tags
+PASS XSS: escape quotes
+PASS URL Google HTTPS
+PASS URL Maps HTTPS
+PASS Reject HTTP
+PASS Reject suffix attack
+PASS Reject credentials
+PASS Reject port
+PASS Reject javascript
+PASS Reject external domain
+PASS Reject backslash
+PASS Reject short password
+PASS Reject too long password
+PASS Accept 14 bytes
+PASS Password hash verify
+PASS Password mismatch
+PASS Email validation
+PASS Reject invalid email
+PASS Reject mailto injection
+PASS CSRF length
+PASS CSRF valid
+PASS CSRF invalid
+PASS CSRF array
+PASS CSRF missing
+PASS Admin access
+PASS Reject operator admin access
+PASS Trim field
+PASS Reject oversized field
+PASS Invite neutral
+PASS Invite voluntary
+30/30 checks
+
+session-v31.php (exit 0)
+PASS guest
+PASS active
+PASS idle expired
+PASS absolute expired
+PASS legacy session
+PASS binding stable
+PASS binding changes
+7/7 checks
+
+monitor.php (exit 0)
+PASS visible label
+PASS absent not deletion
+PASS unknown label
+PASS unverified default
+PASS open to submitted
+PASS open to resolved
+PASS submitted to resolved
+PASS resolved to open
+PASS no direct resolved to submitted
+PASS no invalid transition
+PASS no same state
+PASS unknown incident status
+12/12 monitor checks
+
+database.php (exit 77)
+SKIP: pdo_sqlite missing
+
+monitor-database.php (exit 77)
+SKIP: pdo_sqlite missing

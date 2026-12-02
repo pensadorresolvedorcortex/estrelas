@@ -1,0 +1,14 @@
+{
+  "name": "estrelas/review-os",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "chrome-php/chrome": "^1.9"
+  },
+  "autoload": {
+    "classmap": ["app/"]
+  },
+  "config": {
+    "sort-packages": true
+  }
+}

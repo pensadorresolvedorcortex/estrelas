@@ -1,0 +1,41 @@
+No syntax errors detected in ./tests/unit.php
+No syntax errors detected in ./tests/database.php
+No syntax errors detected in ./bin/setup.php
+No syntax errors detected in ./public/index.php
+No syntax errors detected in ./app/schema.php
+No syntax errors detected in ./app/config.example.php
+No syntax errors detected in ./app/actions.php
+No syntax errors detected in ./app/core.php
+JS syntax PASS
+PASS XSS: escape tags
+PASS XSS: escape quotes
+PASS URL Google HTTPS
+PASS URL Maps HTTPS
+PASS Reject HTTP
+PASS Reject suffix attack
+PASS Reject credentials
+PASS Reject port
+PASS Reject javascript
+PASS Reject external domain
+PASS Reject backslash
+PASS Reject short password
+PASS Reject too long password
+PASS Accept 14 bytes
+PASS Password hash verify
+PASS Password mismatch
+PASS Email validation
+PASS Reject invalid email
+PASS Reject mailto injection
+PASS CSRF length
+PASS CSRF valid
+PASS CSRF invalid
+PASS CSRF array
+PASS CSRF missing
+PASS Admin access
+PASS Reject operator admin access
+PASS Trim field
+PASS Reject oversized field
+PASS Invite neutral
+PASS Invite voluntary
+30/30 checks
+SKIP: pdo_sqlite missing
